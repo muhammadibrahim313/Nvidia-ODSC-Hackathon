@@ -47,7 +47,7 @@ You must submit (according to [this form](https://docs.google.com/forms/d/e/1FAI
 3. Your notebooks (with outputs)
 4. A 3min. video explaining your process (code walkthrough not required).
 
-## Conclusion
+### Conclusion
 
 Have fun! 🎉
 
